@@ -1,33 +1,30 @@
-# Lampa: мой набор плагинов
+# Lampa: мой набор плагинов и настроек
 
-Подходит для Lampa на Android, Android TV, webOS и в браузере.
+## Установка (2 минуты)
 
-## 1. Lampa
+1. **Lampa для Android** — APK из официального репозитория: <https://github.com/yumata/lampa> (Releases).
+2. В Lampa: **Настройки → Расширения → Добавить плагин** и вставить одну ссылку:
 
-Android: скачайте APK из официального репозитория — <https://github.com/yumata/lampa> (раздел Releases).
+   ```
+   https://nonniks.github.io/lampa-plugins/setup.js
+   ```
 
-## 2. TorrServer
+   Плагин один раз сам включит парсер (jac.red), уберёт постер в карточке, включит стеклянный стиль
+   и добавит все плагины ниже. Затем перезапустите Lampa.
+3. **TorrServer** (для торрентов): поставьте MatriX на компьютер/мини-ПК в домашней сети
+   (<https://github.com/YouROK/TorrServer/releases>) или приложение TorrServe на эту же приставку.
+   В Lampa: Настройки → TorrServer → адрес `http://IP:8090` (для TorrServe на приставке — `http://127.0.0.1:8090`).
+   В настройках TorrServer включите TrackTimecode.
 
-Нужен для просмотра торрентов. Поставьте TorrServer (MatriX) на компьютер или мини-ПК в домашней сети
-(<https://github.com/YouROK/TorrServer/releases>) или приложение TorrServe на приставку.
-В Lampa: Настройки → TorrServer → адрес вида `http://IP:8090`.
-В настройках самого TorrServer стоит включить TrackTimecode.
-
-Парсер: Настройки → Парсер → включить, тип Jackett, адрес `jac.red`, ключ пустой.
-
-## 3. Плагины
-
-Настройки → Расширения → Добавить плагин, по одной ссылке:
+## Что ставится
 
 | Плагин | Ссылка |
 |---|---|
-| Torrents Sort 4K (сортировка раздач, память озвучки и аудиодорожки, откат на 5 с после паузы) | `https://nonniks.github.io/lampa-plugins/plugins/torrents-sort-4k.js` |
-| Кино-карточка (фон на весь экран) | `https://nonniks.github.io/lampa-plugins/plugins/cinema-card.js` |
+| Torrents Sort 4K: сортировка раздач, память озвучки и аудиодорожки, откат на 5 с после паузы | `https://nonniks.github.io/lampa-plugins/plugins/torrents-sort-4k.js` |
+| Кино-карточка: фон на весь экран | `https://nonniks.github.io/lampa-plugins/plugins/cinema-card.js` |
 | Настройки TorrServer | `https://lampaplugins.github.io/store/pavelpikta/torrserver-settings.js` |
 | Магазин плагинов | `https://lampaplugins.github.io/store/store.js` |
 | Интерфейс мод | `https://bywolf88.github.io/lampa-plugins/interface_mod.js` |
 | Логотипы вместо названий | `https://lampaplugins.github.io/store/logo.js` |
-
-Для «Кино-карточки»: Настройки → Интерфейс → выключить «Показать постер».
 
 Torrents Sort 4K основан на Torrents Sort (MIT), лицензия внутри файла.
