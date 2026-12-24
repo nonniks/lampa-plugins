@@ -1,7 +1,7 @@
 (function () {
   'use strict';
 
-  var MYPL_RELAY = 'https://gist.githack.com/nonniks/27e5f519e00753e07a54e2929b997eaf/raw/da0e68defea9759e306a13754b098bac641623e3/relay.html';
+  var MYPL_RELAY = 'https://nonniks.github.io/lampa-plugins/plugins/relay.html';
 
 
   function _classCallCheck(instance, Constructor) {

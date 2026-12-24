@@ -12,16 +12,19 @@
         jackett_key: '',
         card_interfice_poster: false,
         glass_style: true,
-        advanced_animation: true
+        advanced_animation: true,
+        mypl_run_trailers: true,
+        mypl_sound_off: true
     };
 
     var plugins = [
         { url: BASE + 'torrents-sort-4k.js', name: 'Torrents Sort 4K', author: 'diviper, 4K edition' },
-        { url: BASE + 'cinema-card.js', name: 'Кино-карточка', author: 'nonniks' },
+        { url: BASE + 'cinema-card.js', name: 'Кино-карточка', author: 'nonniks', off: true },
         { url: 'https://lampaplugins.github.io/store/pavelpikta/torrserver-settings.js', name: 'TorrServer Settings', author: '@pavelpikta' },
         { url: 'https://lampaplugins.github.io/store/store.js', name: 'Pirate Store', author: 'lampaplugins' },
         { url: 'https://bywolf88.github.io/lampa-plugins/interface_mod.js', name: 'Интерфейс мод', author: 'bywolf88' },
-        { url: 'https://lampaplugins.github.io/store/logo.js', name: 'Логотипы вместо названий', author: 'lampaplugins' }
+        { url: 'https://lampaplugins.github.io/store/logo.js', name: 'Логотипы вместо названий', author: 'lampaplugins' },
+        { url: BASE + 'mypl.js', name: 'Mypl трейлеры', author: 'nonniks' }
     ];
 
     function run() {
@@ -33,7 +36,7 @@
 
         var have = Lampa.Plugins.get().map(function (p) { return p.url; });
         plugins.forEach(function (p) {
-            if (have.indexOf(p.url) === -1) Lampa.Plugins.add({ url: p.url, status: 1, name: p.name, author: p.author });
+            if (have.indexOf(p.url) === -1) Lampa.Plugins.add({ url: p.url, status: p.off ? 0 : 1, name: p.name, author: p.author });
         });
 
         Lampa.Storage.set(DONE, true);

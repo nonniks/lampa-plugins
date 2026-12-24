@@ -10,7 +10,7 @@
    ```
 
    Плагин один раз сам включит парсер (jac.red), уберёт постер в карточке, включит стеклянный стиль
-   и добавит все плагины ниже. Затем перезапустите Lampa.
+   и трейлеры Mypl (без звука), а потом добавит все плагины ниже. Затем перезапустите Lampa.
 3. **TorrServer** (для торрентов): поставьте MatriX на компьютер/мини-ПК в домашней сети
    (<https://github.com/YouROK/TorrServer/releases>) или приложение TorrServe на эту же приставку.
    В Lampa: Настройки → TorrServer → адрес `http://IP:8090` (для TorrServe на приставке — `http://127.0.0.1:8090`).
@@ -26,7 +26,8 @@
 | Плагин | Ссылка |
 |---|---|
 | Torrents Sort 4K: сортировка раздач, память озвучки и аудиодорожки, откат на 5 с после паузы | `https://nonniks.github.io/lampa-plugins/plugins/torrents-sort-4k.js` |
-| Кино-карточка: фон на весь экран | `https://nonniks.github.io/lampa-plugins/plugins/cinema-card.js` |
+| Mypl: трейлер на фоне карточки и на главной | `https://nonniks.github.io/lampa-plugins/plugins/mypl.js` |
+| Кино-карточка: фон на весь экран (ставится выключенной) | `https://nonniks.github.io/lampa-plugins/plugins/cinema-card.js` |
 | Настройки TorrServer | `https://lampaplugins.github.io/store/pavelpikta/torrserver-settings.js` |
 | Магазин плагинов | `https://lampaplugins.github.io/store/store.js` |
 | Интерфейс мод | `https://bywolf88.github.io/lampa-plugins/interface_mod.js` |
